@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Настройки текста"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Введите текст:"
+            android:textSize="18sp"
+            android:layout_marginBottom="5dp"/>
+
+        <EditText
+            android:id="@+id/editText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=""
+            android:textSize="18sp"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/sizeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Размер: 20 sp"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <SeekBar
+            android:id="@+id/sizeSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Цвет текста:"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <RadioGroup
+            android:id="@+id/colorGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/redRadio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Красный"
+                android:textSize="16sp"/>
+
+            <RadioButton
+                android:id="@+id/blueRadio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Синий"
+                android:textSize="16sp"/>
+
+            <RadioButton
+                android:id="@+id/greenRadio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Зеленый"
+                android:textSize="16sp"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Стиль текста:"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <CheckBox
+            android:id="@+id/boldCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Жирный"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <CheckBox
+            android:id="@+id/italicCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Курсив"
+            android:textSize="16sp"
+            android:layout_marginBottom="30dp"/>
+
+        <Button
+            android:id="@+id/showButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Показать"
+            android:textSize="20sp"
+            android:padding="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
